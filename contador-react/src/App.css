@@ -1,0 +1,20 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;  /* centra horizontalmente los elementos */
+  gap: 1rem;            /* espacio entre elementos hijos */
+}
+
+button {
+  margin: 0.3rem; /* separa los botones entre sí */
+}
+
+input.form-control {
+  margin-top: 1rem;
+  max-width: 200px;
+  text-align: center;
+}

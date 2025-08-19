@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center; /* centra horizontalmente */
+  align-items: center;     /* centra verticalmente */
+  flex-direction: column;  /* para apilar elementos verticalmente */
+  min-width: 320px;
+  min-height: 100vh;
+}
